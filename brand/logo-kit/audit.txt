@@ -1,0 +1,123 @@
+
+=== lapor-ya-horizontal-black.svg  (2070 bytes)
+viewBox 0 0 960 256 · aspect 3.75 (horizontal)
+colours 1: #000000 · gradients 0 · anchors 119
+margins L42.9 R70.1 T54.2 B43.8 · bbox fill 0.544
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-horizontal-color.svg  (2070 bytes)
+viewBox 0 0 960 256 · aspect 3.75 (horizontal)
+colours 2: #2563eb #0f172a · gradients 0 · anchors 119
+margins L42.9 R70.1 T54.2 B43.8 · bbox fill 0.544
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-horizontal-ink.svg  (2068 bytes)
+viewBox 0 0 960 256 · aspect 3.75 (horizontal)
+colours 1: #0f172a · gradients 0 · anchors 119
+margins L42.9 R70.1 T54.2 B43.8 · bbox fill 0.544
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-horizontal-white.svg  (2070 bytes)
+viewBox 0 0 960 256 · aspect 3.75 (horizontal)
+colours 1: #ffffff · gradients 0 · anchors 119
+margins L42.9 R70.1 T54.2 B43.8 · bbox fill 0.544
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-stacked-black.svg  (2070 bytes)
+viewBox 0 0 640 512 · aspect 1.25 (square)
+colours 1: #000000 · gradients 0 · anchors 119
+margins L10.0 R10.1 T67.2 B34.1 · bbox fill 0.777
+· INFO [complexity] 119 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+· INFO [off-centre-y] Vertical margins differ (top 67.2, bottom 34.1). Remember the optical centre sits slightly above the geometric centre.
+production-readiness score: 98/100 (heuristic)
+
+=== lapor-ya-stacked-color.svg  (2070 bytes)
+viewBox 0 0 640 512 · aspect 1.25 (square)
+colours 2: #2563eb #0f172a · gradients 0 · anchors 119
+margins L10.0 R10.1 T67.2 B34.1 · bbox fill 0.777
+· INFO [complexity] 119 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+· INFO [off-centre-y] Vertical margins differ (top 67.2, bottom 34.1). Remember the optical centre sits slightly above the geometric centre.
+production-readiness score: 98/100 (heuristic)
+
+=== lapor-ya-stacked-ink.svg  (2068 bytes)
+viewBox 0 0 640 512 · aspect 1.25 (square)
+colours 1: #0f172a · gradients 0 · anchors 119
+margins L10.0 R10.1 T67.2 B34.1 · bbox fill 0.777
+· INFO [complexity] 119 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+· INFO [off-centre-y] Vertical margins differ (top 67.2, bottom 34.1). Remember the optical centre sits slightly above the geometric centre.
+production-readiness score: 98/100 (heuristic)
+
+=== lapor-ya-stacked-white.svg  (2070 bytes)
+viewBox 0 0 640 512 · aspect 1.25 (square)
+colours 1: #ffffff · gradients 0 · anchors 119
+margins L10.0 R10.1 T67.2 B34.1 · bbox fill 0.777
+· INFO [complexity] 119 anchor points (library median 53.0, p75 95.5). Check every point earns its place.
+· INFO [off-centre-y] Vertical margins differ (top 67.2, bottom 34.1). Remember the optical centre sits slightly above the geometric centre.
+production-readiness score: 98/100 (heuristic)
+
+=== lapor-ya-symbol-black.svg  (402 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #000000 · gradients 0 · anchors 26
+margins L32.0 R32.0 T36.0 B32.0 · bbox fill 0.551
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-symbol-color.svg  (402 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #2563eb · gradients 0 · anchors 26
+margins L32.0 R32.0 T36.0 B32.0 · bbox fill 0.551
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-symbol-ink.svg  (400 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #0f172a · gradients 0 · anchors 26
+margins L32.0 R32.0 T36.0 B32.0 · bbox fill 0.551
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-symbol-small.svg  (395 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #2563eb · gradients 0 · anchors 24
+margins L32.0 R32.0 T32.0 B40.0 · bbox fill 0.539
+· INFO [off-centre-y] Vertical margins differ (top 32.0, bottom 40.0). Remember the optical centre sits slightly above the geometric centre.
+production-readiness score: 99/100 (heuristic)
+
+=== lapor-ya-symbol-white.svg  (402 bytes)
+viewBox 0 0 256 256 · aspect 1.0 (square)
+colours 1: #ffffff · gradients 0 · anchors 26
+margins L32.0 R32.0 T36.0 B32.0 · bbox fill 0.551
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-wordmark-black.svg  (1775 bytes)
+viewBox 0 0 640 176 · aspect 3.636 (horizontal)
+colours 1: #000000 · gradients 0 · anchors 93
+margins L10.0 R10.1 T14.0 B28.1 · bbox fill 0.737
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-wordmark-color.svg  (1775 bytes)
+viewBox 0 0 640 176 · aspect 3.636 (horizontal)
+colours 1: #0f172a · gradients 0 · anchors 93
+margins L10.0 R10.1 T14.0 B28.1 · bbox fill 0.737
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-wordmark-ink.svg  (1773 bytes)
+viewBox 0 0 640 176 · aspect 3.636 (horizontal)
+colours 1: #0f172a · gradients 0 · anchors 93
+margins L10.0 R10.1 T14.0 B28.1 · bbox fill 0.737
+✔ no issues found
+production-readiness score: 100/100 (heuristic)
+
+=== lapor-ya-wordmark-white.svg  (1775 bytes)
+viewBox 0 0 640 176 · aspect 3.636 (horizontal)
+colours 1: #ffffff · gradients 0 · anchors 93
+margins L10.0 R10.1 T14.0 B28.1 · bbox fill 0.737
+✔ no issues found
+production-readiness score: 100/100 (heuristic)

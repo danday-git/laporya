@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-06",
+  "scope": "A01–A20 audit remediation; local gates, not external deployment",
+  "initialSourceCommit": "0e4fae9",
+  "branch": "codex/audit-completion",
+  "completedAuditIds": 20,
+  "totalAuditIds": 20,
+  "lint": "passed",
+  "build": "passed",
+  "frontendTypecheck": "passed (tsc -b in build)",
+  "backendTypecheck": "passed",
+  "unit": {
+    "passed": 155,
+    "files": 14
+  },
+  "checks": {
+    "integration": 31,
+    "auditApi": 13,
+    "media": 21,
+    "followup": 10,
+    "userCrud": 21,
+    "e2e": 75,
+    "ticketViews": 17,
+    "ui": 17,
+    "completionUi": 13,
+    "docker": 5,
+    "migrationUpgrade": 2
+  },
+  "failedStartupCleanup": 1,
+  "backendBusinessCoverage": {
+    "lines": {
+      "total": 2782,
+      "covered": 2703,
+      "skipped": 0,
+      "pct": 97.16
+    },
+    "statements": {
+      "total": 2782,
+      "covered": 2703,
+      "skipped": 0,
+      "pct": 97.16
+    },
+    "functions": {
+      "total": 176,
+      "covered": 172,
+      "skipped": 0,
+      "pct": 97.72
+    },
+    "branches": {
+      "total": 654,
+      "covered": 581,
+      "skipped": 0,
+      "pct": 88.83
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "dependencyAudit": {
+    "backendRuntime": 0,
+    "frontendFull": 0,
+    "backendDevLow": 3
+  },
+  "mainBundle": {
+    "beforeBytes": 573120,
+    "afterBytes": 434259,
+    "afterGzipBytesApprox": 139870,
+    "allJavascript": false
+  },
+  "dockerColdLoad": {
+    "domContentLoadedMs": 86,
+    "scripts": [
+      {
+        "file": "index-Dw1mM7Q4.js",
+        "encodedBytes": 434259,
+        "durationMs": 38.69999999925494
+      },
+      {
+        "file": "detail-CovlA4vp.js",
+        "encodedBytes": 37379,
+        "durationMs": 3.699999999254942
+      },
+      {
+        "file": "zod-BOlXzgst.js",
+        "encodedBytes": 121222,
+        "durationMs": 5.5
+      },
+      {
+        "file": "chevron-right-CtEIvOYK.js",
+        "encodedBytes": 547,
+        "durationMs": 10.600000001490116
+      },
+      {
+        "file": "send-C6HDMp8S.js",
+        "encodedBytes": 459,
+        "durationMs": 9.899999998509884
+      }
+    ]
+  },
+  "external": {
+    "githubHostedCi": "unverified — no remote",
+    "productionDomain": "not deployed",
+    "workingDatabase": "original Docker volume unchanged; persistent local development copy migrated 2→10"
+  },
+  "changesFromAuditSnapshot": {
+    "modified": [
+      ".gitignore",
+      ".kiro/specs/lapor-ya-helpdesk/tasks.md",
+      "README.md",
+      "apps/backend/.c8rc.json",
+      "apps/backend/package-lock.json",
+      "apps/backend/package.json",
+      "apps/backend/prisma/schema.prisma",
+      "apps/backend/prisma/seed.ts",
+      "apps/backend/src/comments/comment.module.ts",
+      "apps/backend/src/comments/image-storage.service.ts",
+      "apps/backend/src/comments/image-storage.spec.ts",
+      "apps/backend/src/common/dto.ts",
+      "apps/backend/src/common/ticket-access.ts",
+      "apps/backend/src/dashboard/dashboard.module.ts",
+      "apps/backend/src/followup/followup.module.ts",
+      "apps/backend/src/main.ts",
+      "apps/backend/src/notifications/notifications.module.ts",
+      "apps/backend/src/reports/reports.module.ts",
+      "apps/backend/src/settings/settings.module.ts",
+      "apps/backend/src/tickets/ticket.module.ts",
+      "apps/frontend/package-lock.json",
+      "apps/frontend/package.json",
+      "apps/frontend/src/App.tsx",
+      "apps/frontend/src/app.css",
+      "apps/frontend/src/components/comment-composer.tsx",
+      "apps/frontend/src/components/comment-media.tsx",
+      "apps/frontend/src/components/notifications.tsx",
+      "apps/frontend/src/components/shell.tsx",
+      "apps/frontend/src/components/ticket-followup.tsx",
+      "apps/frontend/src/components/ticket-preview.tsx",
+      "apps/frontend/src/components/ticket-table.tsx",
+      "apps/frontend/src/components/ticket-views.tsx",
+      "apps/frontend/src/components/ui.tsx",
+      "apps/frontend/src/lib/api.ts",
+      "apps/frontend/src/lib/report-locale.ts",
+      "apps/frontend/src/lib/service.ts",
+      "apps/frontend/src/lib/types.ts",
+      "apps/frontend/src/pages/admin.tsx",
+      "apps/frontend/src/pages/dashboard.tsx",
+      "apps/frontend/src/pages/detail.tsx",
+      "apps/frontend/src/pages/login.tsx",
+      "apps/frontend/src/pages/new-ticket.tsx",
+      "apps/frontend/src/pages/reminders.tsx",
+      "apps/frontend/src/pages/reports.tsx",
+      "apps/frontend/src/pages/supporting.tsx",
+      "apps/frontend/src/pages/tickets.tsx",
+      "apps/frontend/src/pages/users.tsx",
+      "docs/api.md",
+      "docs/conversation-media.md",
+      "docs/verification.md",
+      "package.json",
+      "scripts/comment-media-checks.mjs",
+      "scripts/coverage.mjs",
+      "scripts/e2e.mjs",
+      "scripts/followup-checks.mjs",
+      "scripts/integration.mjs",
+      "scripts/ticket-view-checks.mjs",
+      "scripts/ui-polish-checks.mjs",
+      "specs/001-helpdesk-ui/README.md",
+      "specs/001-helpdesk-ui/tasks.md",
+      "tests/docker-smoke.mjs",
+      "tests/harness.mjs"
+    ],
+    "added": [
+      ".env.example",
+      ".github/workflows/verify.yml",
+      "apps/backend/prisma/migrations/20261106000000_ticket_idempotency/migration.sql",
+      "apps/backend/prisma/migrations/20261106000001_comment_role_snapshot/migration.sql",
+      "apps/backend/src/app.spec.ts",
+      "apps/backend/src/common/audit-validation.spec.ts",
+      "apps/backend/src/common/i18n.spec.ts",
+      "apps/backend/src/common/validation.ts",
+      "apps/frontend/.env.example",
+      "apps/frontend/src/components/reminder-button.tsx",
+      "apps/frontend/src/lib/i18n.ts",
+      "apps/frontend/src/lib/translations.ts",
+      "docs/implementation-roadmap.md",
+      "docs/recovery.md",
+      "docs/release-checklist.md",
+      "scripts/audit-regression.mjs",
+      "scripts/completion-ui-checks.mjs",
+      "tests/harness-cleanup.test.mjs",
+      "tests/migration-upgrade.mjs",
+      "docs/verification-summary.json"
+    ],
+    "removed": [
+      "apps/frontend/components.json",
+      "apps/backend/src/common/interceptors/logging.interceptor.ts",
+      "apps/frontend/src/index.css",
+      "apps/frontend/src/lib/utils.ts"
+    ]
+  },
+  "localDevelopment": {
+    "date": "2026-11-06",
+    "frontend": "http://localhost:5173",
+    "api": "http://localhost:3000/api/v1",
+    "databaseContainer": "lapor-ya-local-postgres",
+    "databaseVolume": "lapor-ya-local_postgres_data",
+    "databasePort": 55432,
+    "migrationCountBefore": 2,
+    "migrationCountAfter": 10,
+    "existingTicketsPreserved": 3,
+    "existingCommentsPreserved": 3,
+    "originalVolumeUnchanged": true,
+    "backupDirectory": "backups/local-upgrade-2026-11-06T15-44-51-087Z",
+    "apiSmoke": "health/login/me/tickets/settings SLA/weekly report: HTTP 200",
+    "browser": "login page opened",
+    "regressionSuitesRerun": false
+  }
+}

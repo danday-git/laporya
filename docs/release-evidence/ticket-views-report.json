@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-18T12:23:40.544Z",
+  "checks": [
+    "All view data and mutations keep existing ownership, role, workflow and actual timestamp semantics.",
+    "Four views share filtered tickets; switching preserves filters and reset preserves the selected view.",
+    "Kanban preview closes outside without losing view/search or marking the ticket read.",
+    "Kanban handles stale-version conflicts without overwriting a newer edit and saves a retried status change.",
+    "Dragging an open card to In Progress persists a real workflow update.",
+    "Closing requires confirmation; outside cancels safely and reopening clears the old resolution timestamp.",
+    "Timeline draws actual elapsed intervals and bars open preview while preserving timeline context.",
+    "Stepper shows actual ordered history/reopening and full detail returns to the same selected ticket/view.",
+    "Stepper history failures explain the cause and retry restores the recorded workflow.",
+    "All four views pass text contrast, keyboard focus and contained horizontal scrolling at 1440px.",
+    "All four views pass text contrast, keyboard focus and contained horizontal scrolling at 1024px.",
+    "All four views pass text contrast, keyboard focus and contained horizontal scrolling at 768px.",
+    "All four views pass text contrast, keyboard focus and contained horizontal scrolling at 390px.",
+    "All four views pass text contrast, keyboard focus and contained horizontal scrolling at 320px.",
+    "Kanban, timeline and stepper paginate beyond 100 filtered tickets with honest page counts.",
+    "Invalid view URLs fall back safely; My Tickets keeps the established list experience.",
+    "No unexpected browser console/runtime errors during view switching, mutations and navigation."
+  ],
+  "contrast": [
+    {
+      "label": "list 1440",
+      "checked": 82,
+      "failures": []
+    },
+    {
+      "label": "kanban 1440",
+      "checked": 86,
+      "failures": []
+    },
+    {
+      "label": "timeline 1440",
+      "checked": 64,
+      "failures": []
+    },
+    {
+      "label": "stepper 1440",
+      "checked": 88,
+      "failures": []
+    },
+    {
+      "label": "list 1024",
+      "checked": 82,
+      "failures": []
+    },
+    {
+      "label": "kanban 1024",
+      "checked": 86,
+      "failures": []
+    },
+    {
+      "label": "timeline 1024",
+      "checked": 64,
+      "failures": []
+    },
+    {
+      "label": "stepper 1024",
+      "checked": 88,
+      "failures": []
+    },
+    {
+      "label": "list 768",
+      "checked": 65,
+      "failures": []
+    },
+    {
+      "label": "kanban 768",
+      "checked": 69,
+      "failures": []
+    },
+    {
+      "label": "timeline 768",
+      "checked": 47,
+      "failures": []
+    },
+    {
+      "label": "stepper 768",
+      "checked": 71,
+      "failures": []
+    },
+    {
+      "label": "list 390",
+      "checked": 85,
+      "failures": []
+    },
+    {
+      "label": "kanban 390",
+      "checked": 65,
+      "failures": []
+    },
+    {
+      "label": "timeline 390",
+      "checked": 43,
+      "failures": []
+    },
+    {
+      "label": "stepper 390",
+      "checked": 67,
+      "failures": []
+    },
+    {
+      "label": "list 320",
+      "checked": 85,
+      "failures": []
+    },
+    {
+      "label": "kanban 320",
+      "checked": 65,
+      "failures": []
+    },
+    {
+      "label": "timeline 320",
+      "checked": 43,
+      "failures": []
+    },
+    {
+      "label": "stepper 320",
+      "checked": 67,
+      "failures": []
+    }
+  ],
+  "errors": []
+}

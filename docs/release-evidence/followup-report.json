@@ -1,0 +1,18 @@
+{
+  "count": 11,
+  "checks": [
+    "Read state belongs to each user and respects ticket access.",
+    "New comments restore unread; an old or concurrent read cannot hide a newer update; unread filters paginate correctly.",
+    "Calendar date, requester and assignee filters compose with search and reject a reversed date range.",
+    "Personal reminders remain independent from read state, support snooze/completion, and reject another user or past scheduling.",
+    "Number/UUID/detail URL/preview URL create one bidirectional relationship, including duplicate/reverse submissions.",
+    "Group membership changes invalidate stale confirmation, and already-authorized recipients need no prompt.",
+    "Links preserve permissions and hide inaccessible targets; group mentions still invite/notify correctly; unlink is reciprocal.",
+    "Preview keeps a ticket unread; opening complete detail records the visible version as read.",
+    "Browser copy/paste linking, reminder creation and manual unread persist; detail fits 1440/390/320px and passes text contrast.",
+    "Separate reminder page supports due/upcoming/completed, snooze and keyboard rescheduling, with no runtime errors or overflow at three widths.",
+    "Reminder delete cancellation preserves the item; explicit confirmation deletes it and shows success feedback on mobile."
+  ],
+  "errors": [],
+  "finishedAt": "2026-11-18T12:22:11.189Z"
+}

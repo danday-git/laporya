@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-18T12:23:29.669Z",
+  "checks": [
+    "Clean Docker images start in production mode behind a local HTTPS proxy.",
+    "Secure session, CSRF protection, ticket, comment and private image work through HTTPS.",
+    "Employee and IT Support sessions enforce their production ticket, reporting and Tasks permissions.",
+    "Built frontend opens the actual ticket and image in Chrome over HTTPS.",
+    "Container restart preserves session, conversation and image bytes.",
+    "New PostgreSQL and media volumes restore matching metadata, image hash, session and ticket sequence."
+  ],
+  "imageHash": "a43c4bc3ce81c350e25e1fd3acd42d71bff79d1eeb0653779574d2f3f06794a6",
+  "migrations": 13,
+  "independentVolumes": true,
+  "rowCounts": "1|1|1|2|4",
+  "loadMetrics": {
+    "domContentLoadedMs": 124.29999999701977,
+    "scripts": [
+      {
+        "file": "index-CjumsUZE.js",
+        "encodedBytes": 449545,
+        "durationMs": 37.30000000074506
+      },
+      {
+        "file": "detail-CNDfNY0n.js",
+        "encodedBytes": 35324,
+        "durationMs": 12.199999999254942
+      },
+      {
+        "file": "zod-BigF_CDK.js",
+        "encodedBytes": 123863,
+        "durationMs": 20
+      },
+      {
+        "file": "send-CtiXDPSW.js",
+        "encodedBytes": 879,
+        "durationMs": 27.300000000745058
+      }
+    ]
+  },
+  "secureCookie": true,
+  "externalProductionDomain": "not tested"
+}

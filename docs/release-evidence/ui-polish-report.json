@@ -1,0 +1,429 @@
+{
+  "checks": [
+    "Login main heading and labels remain visible on desktop and mobile.",
+    "14 routes at 1440px: contrast, labels and containment",
+    "14 routes at 1024px: contrast, labels and containment",
+    "14 routes at 768px: contrast, labels and containment",
+    "14 routes at 390px: contrast, labels and containment",
+    "14 routes at 320px: contrast, labels and containment",
+    "Notification Escape restores trigger focus.",
+    "Ticket tabs support Home, End and existing arrow navigation.",
+    "Failed ticket form focuses linked summary and retains inline errors.",
+    "User form validation/dialog remain keyboard accessible.",
+    "Small dialog scrolling keeps focused fields clear of header and actions.",
+    "Mobile view picker preserves filters and notification panel stays in viewport.",
+    "Mobile detail links directly to existing handling controls.",
+    "Group form errors link to the name and member selection.",
+    "Support team and employee portal remain accessible under their actual roles.",
+    "Landscape and reduced motion keep content accessible.",
+    "No browser runtime errors."
+  ],
+  "contrast": [
+    {
+      "name": "login-1440",
+      "checked": 8,
+      "failures": []
+    },
+    {
+      "name": "login-390",
+      "checked": 8,
+      "failures": []
+    },
+    {
+      "name": "login-320",
+      "checked": 8,
+      "failures": []
+    },
+    {
+      "name": "dashboard-1440",
+      "checked": 174,
+      "failures": []
+    },
+    {
+      "name": "tickets-1440",
+      "checked": 166,
+      "failures": []
+    },
+    {
+      "name": "kanban-1440",
+      "checked": 175,
+      "failures": []
+    },
+    {
+      "name": "timeline-1440",
+      "checked": 116,
+      "failures": []
+    },
+    {
+      "name": "stepper-1440",
+      "checked": 117,
+      "failures": []
+    },
+    {
+      "name": "detail-1440",
+      "checked": 81,
+      "failures": []
+    },
+    {
+      "name": "create-1440",
+      "checked": 42,
+      "failures": []
+    },
+    {
+      "name": "users-1440",
+      "checked": 67,
+      "failures": []
+    },
+    {
+      "name": "categories-1440",
+      "checked": 40,
+      "failures": []
+    },
+    {
+      "name": "groups-1440",
+      "checked": 59,
+      "failures": []
+    },
+    {
+      "name": "activity-1440",
+      "checked": 126,
+      "failures": []
+    },
+    {
+      "name": "settings-1440",
+      "checked": 70,
+      "failures": []
+    },
+    {
+      "name": "reminders-1440",
+      "checked": 29,
+      "failures": []
+    },
+    {
+      "name": "portal-1440",
+      "checked": 37,
+      "failures": []
+    },
+    {
+      "name": "dashboard-1024",
+      "checked": 173,
+      "failures": []
+    },
+    {
+      "name": "tickets-1024",
+      "checked": 165,
+      "failures": []
+    },
+    {
+      "name": "kanban-1024",
+      "checked": 174,
+      "failures": []
+    },
+    {
+      "name": "timeline-1024",
+      "checked": 115,
+      "failures": []
+    },
+    {
+      "name": "stepper-1024",
+      "checked": 116,
+      "failures": []
+    },
+    {
+      "name": "detail-1024",
+      "checked": 81,
+      "failures": []
+    },
+    {
+      "name": "create-1024",
+      "checked": 42,
+      "failures": []
+    },
+    {
+      "name": "users-1024",
+      "checked": 67,
+      "failures": []
+    },
+    {
+      "name": "categories-1024",
+      "checked": 40,
+      "failures": []
+    },
+    {
+      "name": "groups-1024",
+      "checked": 59,
+      "failures": []
+    },
+    {
+      "name": "activity-1024",
+      "checked": 126,
+      "failures": []
+    },
+    {
+      "name": "settings-1024",
+      "checked": 70,
+      "failures": []
+    },
+    {
+      "name": "reminders-1024",
+      "checked": 29,
+      "failures": []
+    },
+    {
+      "name": "portal-1024",
+      "checked": 37,
+      "failures": []
+    },
+    {
+      "name": "dashboard-768",
+      "checked": 154,
+      "failures": []
+    },
+    {
+      "name": "tickets-768",
+      "checked": 146,
+      "failures": []
+    },
+    {
+      "name": "kanban-768",
+      "checked": 155,
+      "failures": []
+    },
+    {
+      "name": "timeline-768",
+      "checked": 96,
+      "failures": []
+    },
+    {
+      "name": "stepper-768",
+      "checked": 97,
+      "failures": []
+    },
+    {
+      "name": "detail-768",
+      "checked": 62,
+      "failures": []
+    },
+    {
+      "name": "create-768",
+      "checked": 23,
+      "failures": []
+    },
+    {
+      "name": "users-768",
+      "checked": 48,
+      "failures": []
+    },
+    {
+      "name": "categories-768",
+      "checked": 21,
+      "failures": []
+    },
+    {
+      "name": "groups-768",
+      "checked": 40,
+      "failures": []
+    },
+    {
+      "name": "activity-768",
+      "checked": 107,
+      "failures": []
+    },
+    {
+      "name": "settings-768",
+      "checked": 51,
+      "failures": []
+    },
+    {
+      "name": "reminders-768",
+      "checked": 10,
+      "failures": []
+    },
+    {
+      "name": "portal-768",
+      "checked": 18,
+      "failures": []
+    },
+    {
+      "name": "dashboard-390",
+      "checked": 204,
+      "failures": []
+    },
+    {
+      "name": "tickets-390",
+      "checked": 214,
+      "failures": []
+    },
+    {
+      "name": "kanban-390",
+      "checked": 151,
+      "failures": []
+    },
+    {
+      "name": "timeline-390",
+      "checked": 92,
+      "failures": []
+    },
+    {
+      "name": "stepper-390",
+      "checked": 93,
+      "failures": []
+    },
+    {
+      "name": "detail-390",
+      "checked": 63,
+      "failures": []
+    },
+    {
+      "name": "create-390",
+      "checked": 23,
+      "failures": []
+    },
+    {
+      "name": "users-390",
+      "checked": 48,
+      "failures": []
+    },
+    {
+      "name": "categories-390",
+      "checked": 21,
+      "failures": []
+    },
+    {
+      "name": "groups-390",
+      "checked": 40,
+      "failures": []
+    },
+    {
+      "name": "activity-390",
+      "checked": 107,
+      "failures": []
+    },
+    {
+      "name": "settings-390",
+      "checked": 51,
+      "failures": []
+    },
+    {
+      "name": "reminders-390",
+      "checked": 10,
+      "failures": []
+    },
+    {
+      "name": "portal-390",
+      "checked": 18,
+      "failures": []
+    },
+    {
+      "name": "dashboard-320",
+      "checked": 204,
+      "failures": []
+    },
+    {
+      "name": "tickets-320",
+      "checked": 214,
+      "failures": []
+    },
+    {
+      "name": "kanban-320",
+      "checked": 151,
+      "failures": []
+    },
+    {
+      "name": "timeline-320",
+      "checked": 92,
+      "failures": []
+    },
+    {
+      "name": "stepper-320",
+      "checked": 93,
+      "failures": []
+    },
+    {
+      "name": "detail-320",
+      "checked": 63,
+      "failures": []
+    },
+    {
+      "name": "create-320",
+      "checked": 23,
+      "failures": []
+    },
+    {
+      "name": "users-320",
+      "checked": 48,
+      "failures": []
+    },
+    {
+      "name": "categories-320",
+      "checked": 21,
+      "failures": []
+    },
+    {
+      "name": "groups-320",
+      "checked": 40,
+      "failures": []
+    },
+    {
+      "name": "activity-320",
+      "checked": 107,
+      "failures": []
+    },
+    {
+      "name": "settings-320",
+      "checked": 51,
+      "failures": []
+    },
+    {
+      "name": "reminders-320",
+      "checked": 10,
+      "failures": []
+    },
+    {
+      "name": "portal-320",
+      "checked": 18,
+      "failures": []
+    },
+    {
+      "name": "creation validation summary",
+      "checked": 47,
+      "failures": []
+    },
+    {
+      "name": "user validation dialog",
+      "checked": 81,
+      "failures": []
+    },
+    {
+      "name": "small-screen user dialog",
+      "checked": 62,
+      "failures": []
+    },
+    {
+      "name": "small-screen expanded filters",
+      "checked": 80,
+      "failures": []
+    },
+    {
+      "name": "small-screen notification popup",
+      "checked": 77,
+      "failures": []
+    },
+    {
+      "name": "role-IT_SUPPORT",
+      "checked": 17,
+      "failures": []
+    },
+    {
+      "name": "role-EMPLOYEE",
+      "checked": 73,
+      "failures": []
+    },
+    {
+      "name": "landscape reduced motion",
+      "checked": 155,
+      "failures": []
+    }
+  ],
+  "errors": []
+}

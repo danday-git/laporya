@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-18T12:24:26.847Z",
+  "checks": [
+    "Lost response + reload + retry produces one saved ticket and restores the draft safely.",
+    "Initial attachment picker, paste event, removal, retry after reload, preview and mobile gallery work with one saved image.",
+    "A named filter restores status and sorting after reload, can be deleted, and fits a mobile viewport.",
+    "Language updates navigation, settings and document semantics, and persists across reload.",
+    "English destructive-action copy preserves category names and supports cancellation.",
+    "Background refetch preserves SLA edits; navigation can be cancelled and saved targets survive reload.",
+    "English CSV includes actual weekly volume, date range, current statuses, duration, and SLA metrics and targets.",
+    "Ticket resolution invalidates report cache without a page reload.",
+    "Inbox load-more exposes older updates beyond the first 30.",
+    "Conversation retrieves older pages while keeping replies in order.",
+    "English UI preserves user-authored ticket content.",
+    "Settings and reports fit five viewport widths and pass the text-contrast checks.",
+    "Reply and logout still work when sessionStorage is blocked.",
+    "A shared-cookie account change reloads the tab without copying the previous account draft.",
+    "Employee settings expose preferences without inaccessible SLA or report actions.",
+    "No browser runtime errors in the new feature flows."
+  ],
+  "screenshots": [
+    "test-results/screenshots/completion-settings-1440.png",
+    "test-results/screenshots/completion-reports-1440.png",
+    "test-results/screenshots/completion-settings-1024.png",
+    "test-results/screenshots/completion-reports-1024.png",
+    "test-results/screenshots/completion-settings-768.png",
+    "test-results/screenshots/completion-reports-768.png",
+    "test-results/screenshots/completion-settings-390.png",
+    "test-results/screenshots/completion-reports-390.png",
+    "test-results/screenshots/completion-settings-320.png",
+    "test-results/screenshots/completion-reports-320.png"
+  ],
+  "errors": []
+}

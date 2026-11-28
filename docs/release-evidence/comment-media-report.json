@@ -1,0 +1,50 @@
+{
+  "checks": [
+    "Plain JSON comments retain validation, author and existing conversation flow.",
+    "Quote/cancel/send preserves source author, timestamp, reference and separate reply body.",
+    "Native Cmd+V image paste keeps text and never auto-submits.",
+    "Text-only clipboard content remains text and is never treated as an image.",
+    "Removing a pending preview preserves the current reply text.",
+    "File picker accepts 8+3 as ten with a clear overflow message; previews survive tab changes.",
+    "Drag/drop enforces the same capacity and accepts a portrait after removal.",
+    "A real database failure rolls back comments/metadata/activity and removes every new file while preserving composer state.",
+    "Retry stores ten images together with quote and mention fields, prevents duplicate sends, and persists after reload.",
+    "Lightbox shows full image, supports next/previous/arrow keys, Escape and focus restoration.",
+    "Mixed aspect ratios remain uncropped, readable and contained at desktop/tablet/390px/320px.",
+    "Session and ticket authorization protect upload/full/thumbnail access; mismatched ticket/comment references cannot access images.",
+    "Multipart quote/image replies preserve mentions, notification delivery and existing participant access.",
+    "Browser confirms access only after a new recipient is found; cancel preserves the draft and privacy.",
+    "Admin revocation removes participant access, including existing images, reminders and notifications.",
+    "Backend rejects manipulated 11-file requests, spoofed/non-image/oversized content and foreign quote references without side effects.",
+    "A real storage failure returns actionable feedback and creates no comment or metadata.",
+    "Concurrent retries with the same request ID commit once and clean losing request files.",
+    "Image-only replies work; idempotent retries do not create duplicate comments or files.",
+    "Client rejects unsupported/oversized files and focuses helpful validation for an empty reply.",
+    "Deleting a quote source keeps the reply and displays a safe informative fallback.",
+    "Unavailable image files render a readable fallback instead of breaking conversation layout.",
+    "No browser runtime errors."
+  ],
+  "contrast": [
+    {
+      "width": 1440,
+      "checked": 98,
+      "failures": []
+    },
+    {
+      "width": 768,
+      "checked": 87,
+      "failures": []
+    },
+    {
+      "width": 390,
+      "checked": 88,
+      "failures": []
+    },
+    {
+      "width": 320,
+      "checked": 88,
+      "failures": []
+    }
+  ],
+  "errors": []
+}

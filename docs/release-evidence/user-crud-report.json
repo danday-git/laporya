@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-18T12:25:40.056Z",
+  "checks": [
+    "Create, profile and list persist normalized email without exposing password hashes.",
+    "Duplicate and invalid edits fail without changing the stored profile.",
+    "Email and password edits work; previous credentials/sessions stop working and audit contains no password.",
+    "Role/status edits persist; sessions and admin-only CRUD permissions enforce access and protect the last admin/self-delete.",
+    "Delete removes access/list/group membership while preserving ticket ownership and comment identity.",
+    "The released email can create a fresh identity without inheriting the deleted user’s tickets.",
+    "Deleting support releases active assignments, increments version/unread, notifies the owner, and retains resolved-ticket history.",
+    "An audit failure rolls back deletion, identity, sessions, group membership and ticket changes atomically.",
+    "The simple four-column list supports search/empty recovery and disables self-delete.",
+    "Browser create validates required fields and displays the newly persisted account.",
+    "Browser edit retains a failed duplicate draft and saves name/email/role/password/status, including reactivation.",
+    "Delete cancellation keeps the account; confirmation removes it persistently and ends its session.",
+    "Notification popup keeps inside interactions, dismisses on outside/Escape, restores focus, and closes after marking all read.",
+    "User/category dialogs dismiss on backdrop while inside controls remain usable and unsaved user forms request discard confirmation.",
+    "Group forms show actionable name/member validation, retain duplicate errors, and create/edit/delete through real API.",
+    "Mention popup closes outside/Escape/selection; past reminders, empty references and missing-ticket failures explain what to fix.",
+    "Domain validation retains its cause and null profile/group edits are rejected before database mutation.",
+    "Clipboard denial shows an actionable manual-copy dialog that dismisses on outside click.",
+    "Outside dismissal of unsaved-navigation confirmation preserves the form; explicit confirmation proceeds to the chosen menu.",
+    "List, form and delete dialog pass text contrast, keyboard/Escape/focus and overflow checks at 1440/390/320 px.",
+    "No browser runtime errors during user CRUD."
+  ],
+  "contrast": [
+    {
+      "label": "delete dialog desktop",
+      "checked": 92,
+      "failures": []
+    },
+    {
+      "label": "detail validation and mention",
+      "checked": 83,
+      "failures": []
+    },
+    {
+      "label": "manual copy dialog",
+      "checked": 88,
+      "failures": []
+    },
+    {
+      "label": "users list 1440",
+      "checked": 1,
+      "failures": []
+    },
+    {
+      "label": "user form 1440",
+      "checked": 87,
+      "failures": []
+    },
+    {
+      "label": "delete dialog 1440",
+      "checked": 85,
+      "failures": []
+    },
+    {
+      "label": "notification popup 1440",
+      "checked": 84,
+      "failures": []
+    },
+    {
+      "label": "users list 390",
+      "checked": 61,
+      "failures": []
+    },
+    {
+      "label": "user form 390",
+      "checked": 69,
+      "failures": []
+    },
+    {
+      "label": "delete dialog 390",
+      "checked": 67,
+      "failures": []
+    },
+    {
+      "label": "notification popup 390",
+      "checked": 70,
+      "failures": []
+    },
+    {
+      "label": "users list 320",
+      "checked": 61,
+      "failures": []
+    },
+    {
+      "label": "user form 320",
+      "checked": 69,
+      "failures": []
+    },
+    {
+      "label": "delete dialog 320",
+      "checked": 67,
+      "failures": []
+    },
+    {
+      "label": "notification popup 320",
+      "checked": 73,
+      "failures": []
+    }
+  ],
+  "errors": []
+}

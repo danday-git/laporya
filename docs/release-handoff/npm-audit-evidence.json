@@ -1,0 +1,318 @@
+{
+  "date": "2026-11-18",
+  "npmVersion": "11.7.0",
+  "registry": "https://registry.npmjs.org/",
+  "method": "npm audit --json --ignore-scripts against isolated manifest and lockfile copies; runtime mode adds --omit=dev",
+  "upstreamDistTags": {
+    "picomatch": {
+      "latest": "4.0.7"
+    },
+    "deepmerge": {
+      "latest": "4.3.1"
+    }
+  },
+  "reports": {
+    "historical": {
+      "source": "0e4fae9f562f215bd62308241fb61c922dc7c7b3",
+      "scopes": {
+        "root": {
+          "lockfileSha256": "f5f085a3cdbcaac95852ffc43024ee87bbb028c19d6202b1be5d69ef1ac29bbb",
+          "auditedPackages": {},
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        },
+        "backend": {
+          "lockfileSha256": "1ed0c47c5cd690acfab34e5a1eda59a548957b947b2ae6387820950b48d4419f",
+          "auditedPackages": {
+            "node_modules/deepmerge": {
+              "version": "4.3.1",
+              "dev": true
+            },
+            "node_modules/deepmerge-ts": {
+              "version": "8.0.2",
+              "dev": false
+            },
+            "node_modules/picomatch": {
+              "version": "4.0.4",
+              "dev": true
+            },
+            "node_modules/unplugin/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vite/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vitest/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            }
+          },
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 19,
+                "critical": 0,
+                "total": 19
+              },
+              "upstreamFindings": [
+                {
+                  "name": "picomatch",
+                  "severity": "high",
+                  "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+                  "range": "<=4.0.7",
+                  "npmSuggestedRemediation": {
+                    "name": "vitest",
+                    "version": "3.1.4",
+                    "isSemVerMajor": true
+                  }
+                }
+              ]
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        },
+        "frontend": {
+          "lockfileSha256": "183a06f2aad79e00528b101209cb3f68206cca2c0a995f50fcf36a88e703120d",
+          "auditedPackages": {
+            "node_modules/picomatch": {
+              "version": "2.3.2",
+              "dev": true
+            },
+            "node_modules/tinyglobby/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vite/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            }
+          },
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 17,
+                "critical": 0,
+                "total": 17
+              },
+              "upstreamFindings": [
+                {
+                  "name": "picomatch",
+                  "severity": "high",
+                  "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+                  "range": "<=4.0.7",
+                  "npmSuggestedRemediation": {
+                    "name": "tailwindcss",
+                    "version": "4.3.5",
+                    "isSemVerMajor": true
+                  }
+                }
+              ]
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        }
+      }
+    },
+    "current": {
+      "source": "18 November candidate workspace, without a candidate commit",
+      "scopes": {
+        "root": {
+          "lockfileSha256": "e04a8011127bae4095a864daa5a4ecf9da4c17f538533644828dbc0fcb472a67",
+          "auditedPackages": {},
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        },
+        "backend": {
+          "lockfileSha256": "1246885faa9f5a3d4c152b39f0cd1845a2da1b0fbacd83289b457740c7f25ee2",
+          "auditedPackages": {
+            "node_modules/deepmerge": {
+              "version": "4.3.1",
+              "dev": true
+            },
+            "node_modules/deepmerge-ts": {
+              "version": "8.0.2",
+              "dev": false
+            },
+            "node_modules/picomatch": {
+              "version": "4.0.4",
+              "dev": true
+            },
+            "node_modules/unplugin/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vite/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vitest/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            }
+          },
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 19,
+                "critical": 0,
+                "total": 19
+              },
+              "upstreamFindings": [
+                {
+                  "name": "picomatch",
+                  "severity": "high",
+                  "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+                  "range": "<=4.0.7",
+                  "npmSuggestedRemediation": {
+                    "name": "vitest",
+                    "version": "3.1.4",
+                    "isSemVerMajor": true
+                  }
+                }
+              ]
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        },
+        "frontend": {
+          "lockfileSha256": "812482852816e104a4a122e83e5cb893027ddb884bf78b449d023db8bb802f21",
+          "auditedPackages": {
+            "node_modules/picomatch": {
+              "version": "2.3.2",
+              "dev": true
+            },
+            "node_modules/tinyglobby/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            },
+            "node_modules/vite/node_modules/picomatch": {
+              "version": "4.0.7",
+              "dev": true
+            }
+          },
+          "audits": {
+            "full": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 17,
+                "critical": 0,
+                "total": 17
+              },
+              "upstreamFindings": [
+                {
+                  "name": "picomatch",
+                  "severity": "high",
+                  "url": "https://github.com/advisories/GHSA-fc5q-39xc-vjpf",
+                  "range": "<=4.0.7",
+                  "npmSuggestedRemediation": {
+                    "name": "vite",
+                    "version": "6.2.7",
+                    "isSemVerMajor": true
+                  }
+                }
+              ]
+            },
+            "runtime": {
+              "counts": {
+                "info": 0,
+                "low": 0,
+                "moderate": 0,
+                "high": 0,
+                "critical": 0,
+                "total": 0
+              },
+              "upstreamFindings": []
+            }
+          }
+        }
+      }
+    }
+  }
+}

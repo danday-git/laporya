@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-18T12:22:51.573Z",
+  "checks": [
+    "Protected URL redirects to login.",
+    "Empty login validates visible fields.",
+    "Wrong email and wrong password show identical safe browser errors.",
+    "Employee login opens My Tickets.",
+    "Employee dashboard route stays within employee access.",
+    "Employee URL access to another requester ticket is denied.",
+    "Preview enforces the same requester permissions as full detail.",
+    "Preview loading, server error/retry, backdrop close and filter preservation work.",
+    "Empty ticket form shows field validation.",
+    "Pending submission gives visible feedback and disables edits, cancel and duplicate submission.",
+    "Server failure retains the ticket draft and permits retry.",
+    "Ticket draft restores after reload with an explicit unsent indicator.",
+    "Successful creation shows a persisted receipt and preview without duplicate tickets.",
+    "Success confirmation persists after the toast duration; Escape restores preview trigger focus.",
+    "Persistent confirmation can be dismissed without removing the created ticket.",
+    "Preview traps keyboard focus and opens full ticket detail explicitly.",
+    "Employee direct API property mutation is denied.",
+    "Preview detail uses the server-generated ID and preserves employee permissions.",
+    "Employee sees read-only ticket properties.",
+    "Comment confirmation stays in context and toast dismiss closes transient feedback.",
+    "Public comment validation and successful submission.",
+    "Ticket and comment survive a page reload.",
+    "Activity tab displays real creation/comment events.",
+    "Support login opens the operational dashboard.",
+    "Keyboard skip link moves focus past navigation to the main content.",
+    "Chart data toggle exposes actual daily counts.",
+    "Debounced search and combined priority filter.",
+    "Individual filter removal preserves the other active filters.",
+    "Reset clears all filters while refresh preserves the selected filter.",
+    "Conflicting edits show a working refresh action before retry.",
+    "Support assignment and status update persist.",
+    "Employee sees the support status change from My Tickets with read-only properties.",
+    "Support priority/category editing and public reply work.",
+    "Resolution updates the badge and timestamps.",
+    "Dashboard refreshes live metrics after processing and resolution.",
+    "Dashboard ticket links, table subjects and detail breadcrumb navigate correctly.",
+    "Recent tickets link navigates to All Tickets.",
+    "Activity, team and account navigation have working destinations.",
+    "Support operational routes fit 1440px.",
+    "Support operational routes fit 1024px.",
+    "Support operational routes fit 768px.",
+    "Support operational routes fit 390px.",
+    "Support operational routes fit 320px.",
+    "Admin creates a category through the dialog.",
+    "New category is available in the create form before deactivation.",
+    "Admin edits a category name.",
+    "Inactive categories disappear from the create form.",
+    "Admin creates a user account with a valid password.",
+    "Admin user edit is reflected in the table.",
+    "Dialog closes with Escape.",
+    "Dialog close button works.",
+    "Admin deactivates and reactivates an account through the edit form.",
+    "Admin can reactivate a category.",
+    "Dialog Cancel returns to the unchanged list.",
+    "Pagination next/previous loads different server pages.",
+    "Status and category dropdowns produce working filters.",
+    "No-results state explains the filter and offers a working reset.",
+    "All sidebar links, logo link and create-form Cancel navigate correctly.",
+    "Read failure and Coba Lagi recover through the server.",
+    "Slow reads show loading feedback and replace it when the response arrives.",
+    "Admin management layouts and text contrast at 1440px.",
+    "Admin management layouts and text contrast at 390px.",
+    "Admin management layouts and text contrast at 320px.",
+    "Newly created account can log in and sees an honest empty state.",
+    "New account creates its own ticket for responsive detail verification.",
+    "Responsive routes and drawer at 1440px.",
+    "Responsive routes and drawer at 1024px.",
+    "Responsive routes and drawer at 768px.",
+    "Responsive routes and drawer at 390px.",
+    "Responsive routes and drawer at 320px.",
+    "Form follows keyboard order with visible focus.",
+    "Dropdown keeps native keyboard selection with a consistent chevron and non-overlapping text padding.",
+    "Reduced motion disables loading animation.",
+    "Rendered text contrast passes on all inspected routes, dialogs, fields and chart labels.",
+    "No unexpected browser console or runtime errors."
+  ],
+  "screenshots": [
+    "ticket-created-preview",
+    "detail-employee",
+    "tickets-filtered",
+    "detail-support",
+    "overview",
+    "admin-users",
+    "create-ticket",
+    "ticket-preview-1440",
+    "ticket-preview-390",
+    "create-mobile"
+  ],
+  "errors": [],
+  "contrast": [
+    {
+      "label": "login validation",
+      "checked": 13,
+      "failures": []
+    },
+    {
+      "label": "created ticket preview",
+      "checked": 95,
+      "failures": []
+    },
+    {
+      "label": "employee detail",
+      "checked": 73,
+      "failures": []
+    },
+    {
+      "label": "support dashboard",
+      "checked": 172,
+      "failures": []
+    },
+    {
+      "label": "1440px /dashboard",
+      "checked": 171,
+      "failures": []
+    },
+    {
+      "label": "1440px /tickets",
+      "checked": 173,
+      "failures": []
+    },
+    {
+      "label": "1440px /tickets/42552cac-0672-487a-b3b2-2ac2334d4235",
+      "checked": 84,
+      "failures": []
+    },
+    {
+      "label": "1440px /team",
+      "checked": 34,
+      "failures": []
+    },
+    {
+      "label": "1440px /activity",
+      "checked": 166,
+      "failures": []
+    },
+    {
+      "label": "390px /dashboard",
+      "checked": 204,
+      "failures": []
+    },
+    {
+      "label": "390px /tickets",
+      "checked": 230,
+      "failures": []
+    },
+    {
+      "label": "390px /tickets/42552cac-0672-487a-b3b2-2ac2334d4235",
+      "checked": 68,
+      "failures": []
+    },
+    {
+      "label": "390px /team",
+      "checked": 17,
+      "failures": []
+    },
+    {
+      "label": "390px /activity",
+      "checked": 149,
+      "failures": []
+    },
+    {
+      "label": "admin categories",
+      "checked": 46,
+      "failures": []
+    },
+    {
+      "label": "admin users",
+      "checked": 74,
+      "failures": []
+    },
+    {
+      "label": "user dialog",
+      "checked": 82,
+      "failures": []
+    },
+    {
+      "label": "1440px /admin/users",
+      "checked": 73,
+      "failures": []
+    },
+    {
+      "label": "1440px /admin/categories",
+      "checked": 45,
+      "failures": []
+    },
+    {
+      "label": "390px /admin/users",
+      "checked": 54,
+      "failures": []
+    },
+    {
+      "label": "390px /admin/categories",
+      "checked": 26,
+      "failures": []
+    },
+    {
+      "label": "320px /admin/users",
+      "checked": 54,
+      "failures": []
+    },
+    {
+      "label": "320px /admin/categories",
+      "checked": 26,
+      "failures": []
+    },
+    {
+      "label": "preview 1440px",
+      "checked": 58,
+      "failures": []
+    },
+    {
+      "label": "preview 1024px",
+      "checked": 58,
+      "failures": []
+    },
+    {
+      "label": "preview 768px",
+      "checked": 47,
+      "failures": []
+    },
+    {
+      "label": "preview 390px",
+      "checked": 52,
+      "failures": []
+    },
+    {
+      "label": "390px /my-tickets",
+      "checked": 33,
+      "failures": []
+    },
+    {
+      "label": "390px /tickets/new",
+      "checked": 23,
+      "failures": []
+    },
+    {
+      "label": "390px /tickets/a81cb147-ff6c-4e81-a389-acb20b24465a",
+      "checked": 59,
+      "failures": []
+    },
+    {
+      "label": "390px /settings",
+      "checked": 20,
+      "failures": []
+    },
+    {
+      "label": "preview 320px",
+      "checked": 52,
+      "failures": []
+    }
+  ]
+}

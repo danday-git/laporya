@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18T12:24:44.313Z",
+  "checks": [
+    "Upgrade preserves ticket/comment data and leaves unknown historic roles null.",
+    "Existing users receive an auth version and only historical counterpart copies are redacted.",
+    "First historical resolution and its priority are recovered from activity.",
+    "A pre-Tasks database gains the Tasks table and the single-timer constraint.",
+    "Repeated migrate deploy applies every named migration exactly once."
+  ]
+}

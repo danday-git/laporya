@@ -1,0 +1,780 @@
+{
+  "browser": "157.0.8103.79",
+  "fixture": "Synthetic PostgreSQL data",
+  "screenshots": [
+    {
+      "path": "desktop-login.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/login",
+      "role": "PUBLIC",
+      "headings": [
+        "Masuk ke akunmu"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-dashboard.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/dashboard",
+      "role": "ADMIN",
+      "headings": [
+        "Ringkasan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-all-tickets.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-kanban.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets?view=kanban",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-timeline.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets?view=timeline",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-stepper.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets?view=stepper",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-ticket-preview.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets?preview=:id",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-ticket-detail.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets/:id",
+      "role": "ADMIN",
+      "headings": [
+        "Printer lantai 3 tidak merespons"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-activity.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/activity",
+      "role": "ADMIN",
+      "headings": [
+        "Aktivitas Workspace"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-tasks.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tasks",
+      "role": "ADMIN",
+      "headings": [
+        "Tasks"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-reports.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/reports",
+      "role": "ADMIN",
+      "headings": [
+        "Laporan Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-users.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/admin/users",
+      "role": "ADMIN",
+      "headings": [
+        "Pengguna"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-categories.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/admin/categories",
+      "role": "ADMIN",
+      "headings": [
+        "Kategori Layanan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-groups.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/admin/groups",
+      "role": "ADMIN",
+      "headings": [
+        "Grup Divisi"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 60,
+        "failures": []
+      }
+    },
+    {
+      "path": "desktop-settings-admin.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/settings",
+      "role": "ADMIN",
+      "headings": [
+        "Pengaturan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-not-found.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/phase-0-page-not-found",
+      "role": "ADMIN",
+      "headings": [
+        "Halaman tidak ditemukan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-notifications.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/dashboard",
+      "role": "ADMIN",
+      "headings": [
+        "Ringkasan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-team.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/team",
+      "role": "IT_SUPPORT",
+      "headings": [
+        "Tim Support"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-my-tickets.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/my-tickets",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Tiket Saya"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-create-ticket.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets/new",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Buat Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-reminders.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/reminders",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengingat"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-settings-employee.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/settings",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengaturan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "desktop-employee-ticket-detail.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/tickets/:id",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Printer lantai 3 tidak merespons"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-login.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/login",
+      "role": "PUBLIC",
+      "headings": [
+        "Masuk ke akunmu"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-dashboard.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/dashboard",
+      "role": "ADMIN",
+      "headings": [
+        "Ringkasan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-all-tickets.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-kanban.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets?view=kanban",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-timeline.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets?view=timeline",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-stepper.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets?view=stepper",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-ticket-preview.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets?preview=:id",
+      "role": "ADMIN",
+      "headings": [
+        "Semua Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-ticket-detail.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets/:id",
+      "role": "ADMIN",
+      "headings": [
+        "Printer lantai 3 tidak merespons"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-activity.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/activity",
+      "role": "ADMIN",
+      "headings": [
+        "Aktivitas Workspace"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-tasks.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tasks",
+      "role": "ADMIN",
+      "headings": [
+        "Tasks"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-reports.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/reports",
+      "role": "ADMIN",
+      "headings": [
+        "Laporan Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-users.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/admin/users",
+      "role": "ADMIN",
+      "headings": [
+        "Pengguna"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-categories.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/admin/categories",
+      "role": "ADMIN",
+      "headings": [
+        "Kategori Layanan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-groups.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/admin/groups",
+      "role": "ADMIN",
+      "headings": [
+        "Grup Divisi"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 41,
+        "failures": []
+      }
+    },
+    {
+      "path": "mobile-settings-admin.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/settings",
+      "role": "ADMIN",
+      "headings": [
+        "Pengaturan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-not-found.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/phase-0-page-not-found",
+      "role": "ADMIN",
+      "headings": [
+        "Halaman tidak ditemukan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-notifications.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/dashboard",
+      "role": "ADMIN",
+      "headings": [
+        "Ringkasan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-team.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/team",
+      "role": "IT_SUPPORT",
+      "headings": [
+        "Tim Support"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-my-tickets.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/my-tickets",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Tiket Saya"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-create-ticket.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets/new",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Buat Tiket"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-reminders.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/reminders",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengingat"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-settings-employee.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/settings",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengaturan"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "mobile-employee-ticket-detail.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/tickets/:id",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Printer lantai 3 tidak merespons"
+      ],
+      "overflow": 0,
+      "failures": []
+    },
+    {
+      "path": "tablet-groups.png",
+      "device": "tablet",
+      "viewport": {
+        "width": 1024,
+        "height": 850
+      },
+      "route": "/admin/groups",
+      "role": "ADMIN",
+      "headings": [
+        "Grup Divisi"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 60,
+        "failures": []
+      }
+    },
+    {
+      "path": "desktop-reminders-completed.png",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "route": "/reminders",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengingat"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 21,
+        "failures": []
+      }
+    },
+    {
+      "path": "mobile-reminders-completed.png",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/reminders",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengingat"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 10,
+        "failures": []
+      }
+    },
+    {
+      "path": "tablet-reminders-completed.png",
+      "device": "tablet",
+      "viewport": {
+        "width": 1024,
+        "height": 850
+      },
+      "route": "/reminders",
+      "role": "EMPLOYEE",
+      "headings": [
+        "Pengingat"
+      ],
+      "overflow": 0,
+      "failures": [],
+      "contrast": {
+        "checked": 21,
+        "failures": []
+      }
+    }
+  ]
+}

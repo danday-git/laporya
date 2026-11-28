@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-18T12:22:56.788Z",
+  "checks": [
+    "Fresh backend starts with its real modules and database health is ready.",
+    "Directory serves role-appropriate contact fields and counts instead of group membership lists.",
+    "Settings and reports routes are registered and respond through the HTTP API.",
+    "Endpoints require a session.",
+    "Invalid credentials have identical safe responses.",
+    "Mutations require the session CSRF token.",
+    "DTO errors retain field-specific validation.",
+    "Creation defaults, ownership and server number are correct.",
+    "Eight concurrent creations have unique numbers.",
+    "Employee cannot expand list ownership via scope.",
+    "Cross-owner detail/comments/activity are denied.",
+    "Role guards enforce mutations on server.",
+    "Combined case-insensitive search/filter/pagination.",
+    "Valid transitions and assignment persist.",
+    "Stale version updates are rejected.",
+    "Resolving/reopening timestamps follow workflow.",
+    "Comments validate, persist and retain author.",
+    "Atomic activity log and chronological order.",
+    "Dashboard counts match the database.",
+    "No resolved tickets produces a null average rather than an invented duration.",
+    "Employees cannot read the operational dashboard.",
+    "Casefold uniqueness and category deactivation.",
+    "Account creation, duplicate emails and immediate session invalidation.",
+    "The last administrator is protected.",
+    "Changing an administrator’s own role invalidates the current session without resaving it.",
+    "Absolute eight-hour session lifetime.",
+    "Logout invalidates session reuse.",
+    "Administrative changes are auditable.",
+    "Injected audit failure rolls back ticket creation, property update and comment atomically.",
+    "Sessions, tickets and comments survive a backend process restart.",
+    "10,000 tickets / 1,000 users API latency (local HTTP, including transport): /tickets: 12ms, /dashboard/summary: 17ms, /tickets/22131ef7-eb16-4280-80ce-505dd3412ae2: 4ms",
+    "Eleventh login attempt from one IP is rate limited within fifteen minutes.",
+    "Public API route enforces its configured rate and returns a route-appropriate message."
+  ],
+  "timings": [
+    "/tickets: 12ms",
+    "/dashboard/summary: 17ms",
+    "/tickets/22131ef7-eb16-4280-80ce-505dd3412ae2: 4ms"
+  ],
+  "dataset": {
+    "tickets": 10000,
+    "users": 1000
+  }
+}

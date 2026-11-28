@@ -1,0 +1,53 @@
+{
+  "brand": "Lapor YA!",
+  "tagline": "Laporan jelas. Respons terarah.",
+  "brief": "Helpdesk internal untuk kebutuhan IT, HR, dan GA. Arah A dari putaran pertama dikembangkan dengan bentuk sederhana, tegas, dan profesional.",
+  "adjectives": [
+    "Sederhana",
+    "Tegas",
+    "Profesional",
+    "Mudah dikenali"
+  ],
+  "criteria": "Terbaca pada ikon kecil, satu warna, dan latar gelap; tulisan tetap jelas pada header aplikasi.",
+  "industry": "saas",
+  "mockups": [
+    "website",
+    "favicon-tab",
+    "app-icon",
+    "badge",
+    "business-card",
+    "social"
+  ],
+  "nav": [
+    "Laporan Saya",
+    "Buat Laporan",
+    "Bantuan"
+  ],
+  "brand_color": "#2563EB",
+  "greyscale": false,
+  "final": true,
+  "round": 3,
+  "concepts": [
+    {
+      "name": "Respons Jelas",
+      "symbol": "../masters/lapor-ya-symbol-color.svg",
+      "lockup": "../masters/lapor-ya-horizontal-color.svg",
+      "stacked": "../masters/lapor-ya-stacked-color.svg",
+      "symbol_on_tile": "../masters/lapor-ya-symbol-white.svg",
+      "lockup_on_dark": "../masters/lapor-ya-horizontal-white.svg",
+      "tile_color": "#2563EB",
+      "idea": "Centang menyatu dengan bingkai percakapan: laporan yang mendapat respons.",
+      "rationale": [
+        "Satu kontur menghubungkan centang dengan sisi kanan bingkai.",
+        "Tulisan geometris mempertahankan karakter ramah dari putaran pertama.",
+        "Versi kecil memakai bingkai lebih tebal dan ekor yang disederhanakan."
+      ]
+    }
+  ],
+  "recommendation": "Gunakan logo horizontal berwarna untuk header, dan simbol kecil untuk favicon.",
+  "next_steps": [
+    "Gunakan SVG sebagai master; PNG untuk aplikasi yang tidak menerima SVG.",
+    "Ikuti panduan ukuran, ruang bebas, dan latar pada usage-guide.md.",
+    "Pemeriksaan merek belum dilakukan; kemiripan perlu ditinjau sebelum penggunaan komersial."
+  ]
+}
