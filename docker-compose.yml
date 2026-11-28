@@ -1,0 +1,53 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: lapor_ya
+      POSTGRES_USER: lapor_ya
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env.prod or shell}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lapor_ya -d lapor_ya"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  backend:
+    build: ./apps/backend
+    environment:
+      NODE_ENV: ${APP_NODE_ENV:-development}
+      DATABASE_URL: postgresql://lapor_ya:${POSTGRES_PASSWORD}@postgres:5432/lapor_ya
+      SESSION_SECRET: ${SESSION_SECRET:?Set a random SESSION_SECRET}
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:8080}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      PASSWORD_RESET_SMTP_URL: ${PASSWORD_RESET_SMTP_URL:-}
+      PASSWORD_RESET_FROM: ${PASSWORD_RESET_FROM:-}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-1}
+      PORT: 3000
+      WORKSPACE_NAME: ${WORKSPACE_NAME:-Layanan Internal}
+      DEMO_MODE: ${DEMO_MODE:-false}
+      PUBLIC_DEMO: ${PUBLIC_DEMO:-false}
+      ATTACHMENT_STORAGE_DIR: /app/var/comment-images
+    volumes:
+      - comment_images:/app/var/comment-images
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/v1/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+  frontend:
+    build: ./apps/frontend
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+volumes:
+  postgres_data:
+  comment_images:

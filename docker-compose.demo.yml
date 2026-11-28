@@ -1,0 +1,35 @@
+# Public demo deployment. Use together with the production override:
+#
+#   docker compose -p lapor-ya-demo --env-file .env.demo \
+#     -f docker-compose.yml -f docker-compose.prod.yml -f docker-compose.demo.yml up -d --build
+#
+# This stack must be separate from any real deployment: its own database, secrets and domain.
+# It holds only fictional data and resets itself every hour. See docs/demo-security.md.
+services:
+  backend:
+    environment:
+      PUBLIC_DEMO: "true"
+      DEMO_MODE: "false"
+      WORKSPACE_NAME: ${WORKSPACE_NAME:-Acme Operations}
+      # Guest rate limits key on the client IP, so set this to match your proxy chain.
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-1}
+  demo-reset:
+    # Clears everything visitors wrote and re-seeds the fictional workspace.
+    # Refuses to run if the database contains any account that is not a demo account.
+    build: ./apps/backend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgresql://lapor_ya:${POSTGRES_PASSWORD}@postgres:5432/lapor_ya
+      SESSION_SECRET: ${SESSION_SECRET:?Set a random SESSION_SECRET}
+      FRONTEND_URL: ${FRONTEND_URL:?Set the HTTPS origin of the demo}
+      PUBLIC_DEMO: "true"
+      DEMO_RESET: "true"
+      DEMO_RESET_INTERVAL_SECONDS: ${DEMO_RESET_INTERVAL_SECONDS:-3600}
+    depends_on:
+      backend:
+        condition: service_healthy
+    command:
+      - sh
+      - -c
+      - 'node dist/prisma/seed.js || true; while true; do sleep "$${DEMO_RESET_INTERVAL_SECONDS}"; node dist/prisma/seed.js || true; done'
