@@ -1,0 +1,93 @@
+# ============================================================
+# Environment variables — JANGAN PERNAH commit file ini
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+.env.prod
+playwright-report/
+test-results/
+
+# ============================================================
+# Dependencies
+# ============================================================
+node_modules/
+.pnp
+.pnp.js
+
+# ============================================================
+# Build output
+# ============================================================
+dist/
+build/
+out/
+
+# ============================================================
+# NestJS / TypeScript
+# ============================================================
+*.js.map
+*.d.ts
+!apps/frontend/src/vite-env.d.ts
+tsconfig.tsbuildinfo
+
+# ============================================================
+# Prisma
+# ============================================================
+# Jangan ignore prisma/schema.prisma — itu perlu di-commit
+# Tapi ignore generated types jika tidak menggunakan output custom
+
+# ============================================================
+# Logs
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================================
+# Coverage
+# ============================================================
+coverage/
+coverage-integration/
+.coverage/
+.nyc_output
+
+# ============================================================
+# OS & Editor
+# ============================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ============================================================
+# Docker
+# ============================================================
+.docker/
+
+# ============================================================
+# Misc
+# ============================================================
+*.tgz
+*.tar.gz
+backups/
+var/comment-images/
+apps/backend/var/comment-images/
+*.dump
+
+# Local editor task execution history
+.kiro/**/tasks.meta.json
+
+# Third-party agent skills and local tool state: reinstallable, not part of the app.
+.agents/
+skills-lock.json
+.impeccable/
+
+# Local runtime data (database dumps, uploaded images)
+var/

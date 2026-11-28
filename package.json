@@ -1,0 +1,33 @@
+{
+  "name": "lapor-ya",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --prefix apps/backend && npm run build --prefix apps/frontend",
+    "test:unit": "npm run test:unit --prefix apps/backend",
+    "test:integration": "node --env-file=.env.local scripts/integration.mjs",
+    "test:e2e": "node --env-file=.env.local scripts/e2e.mjs",
+    "test:followup": "node --env-file=.env.local scripts/followup-checks.mjs",
+    "test:users": "node --env-file=.env.local scripts/user-crud-checks.mjs",
+    "test:ui": "node --env-file=.env.local scripts/ui-polish-checks.mjs",
+    "test:views": "node --env-file=.env.local scripts/ticket-view-checks.mjs",
+    "test:coverage": "node --env-file=.env.local scripts/coverage.mjs",
+    "lint": "npm run lint --prefix apps/backend && npm run lint --prefix apps/frontend",
+    "db:generate": "npm run db:generate --prefix apps/backend",
+    "db:migrate": "node --env-file=.env.local apps/backend/node_modules/prisma/build/index.js migrate deploy --schema apps/backend/prisma/schema.prisma",
+    "db:seed": "npm run db:seed --prefix apps/backend",
+    "test:comments": "node --env-file=.env.local scripts/comment-media-checks.mjs",
+    "test:audit": "node --env-file=.env.local scripts/audit-regression.mjs",
+    "test:harness": "node --env-file=.env.local --test tests/harness-cleanup.test.mjs",
+    "test:completion": "node --env-file=.env.local scripts/completion-ui-checks.mjs",
+    "test:tasks": "node --env-file=.env.local scripts/tasks-checks.mjs",
+    "test:chat": "node --env-file=.env.local scripts/chat-checks.mjs",
+    "test:demo": "node --env-file=.env.local scripts/demo-checks.mjs",
+    "test:docker": "node tests/docker-smoke.mjs",
+    "test:migrations": "node --env-file=.env.local tests/migration-upgrade.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}
