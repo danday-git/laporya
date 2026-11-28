@@ -56,7 +56,9 @@ apps/backend/        REST API, autentikasi, dan Prisma
 apps/backend/prisma/ Schema, migrasi, dan seed
 scripts/             Development, bootstrap, dan pengujian
 tests/               Harness, pengujian migrasi, dan smoke Docker
-docs/                API, panduan operasional, dan bukti verifikasi
+docs/                PRD, audit, API, panduan operasional, dan bukti verifikasi
+brand/logo-kit/      Logo Lapor YA! (master SVG, PNG, dan panduan pemakaian)
+.kiro/specs/         Requirements, desain, dan task awal (spec-driven)
 ```
 
 ## Demo untuk portofolio
