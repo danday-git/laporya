@@ -1,0 +1,89 @@
+{
+  "name": "lapor-ya-backend",
+  "version": "0.1.0",
+  "description": "Lapor YA! Helpdesk Backend",
+  "author": "",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "nest build",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:debug": "nest start --debug --watch",
+    "start:prod": "node dist/src/main.js",
+    "lint": "eslint \"{src,apps,libs,test}/**/*.ts\"",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "test:coverage": "cd ../.. && npm run test:coverage",
+    "test:e2e": "cd ../.. && npm run test:e2e",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "node --env-file=../../.env.local dist/prisma/seed.js",
+    "pretest:unit": "npm run build",
+    "test:unit": "vitest --run",
+    "test:integration": "cd ../.. && npm run test:integration"
+  },
+  "dependencies": {
+    "@better-auth/prisma-adapter": "1.7.28",
+    "@nestjs/common": "^11.2.11",
+    "@nestjs/config": "^4.0.4",
+    "@nestjs/core": "^11.2.11",
+    "@nestjs/platform-express": "^11.2.11",
+    "@nestjs/swagger": "^11.4.8",
+    "@nestjs/throttler": "^6.8.0",
+    "@prisma/client": "^6.19.3",
+    "argon2": "^0.41.1",
+    "better-auth": "1.7.28",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.4",
+    "joi": "^17.13.9",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.23.1",
+    "prisma": "^6.19.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sharp": "^0.35.5",
+    "zod": "4.6.7"
+  },
+  "prisma": {
+    "seed": "ts-node-esm prisma/seed.ts"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.24",
+    "@nestjs/schematics": "^11.1.0",
+    "@nestjs/testing": "^11.2.11",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.5",
+    "@types/nodemailer": "^8.0.2",
+    "@typescript-eslint/eslint-plugin": "^8.73.0",
+    "@typescript-eslint/parser": "^8.73.0",
+    "@vitest/coverage-v8": "^5.0.4",
+    "c8": "^12.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.7",
+    "fast-check": "^3.23.2",
+    "prettier": "^3.10.1",
+    "source-map-support": "^0.5.21",
+    "supertest": "^7.3.2",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.7.0",
+    "unplugin-swc": "^1.6.0",
+    "vitest": "^5.0.4"
+  },
+  "overrides": {
+    "@prisma/config": {
+      "deepmerge-ts": "^8.0.0",
+      "effect": "3.22.1"
+    },
+    "@nestjs/swagger": {
+      "js-yaml": "^5.4.1"
+    },
+    "multer": "^2.5.0",
+    "minimatch": "^11.0.5",
+    "glob": "^14.0.4"
+  }
+}

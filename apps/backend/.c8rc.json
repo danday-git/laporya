@@ -1,0 +1,26 @@
+{
+  "temp-directory": ".coverage/raw",
+  "reports-dir": "coverage-integration",
+  "reporter": [
+    "text",
+    "json-summary",
+    "html"
+  ],
+  "all": true,
+  "src": [
+    "dist/src"
+  ],
+  "include": [
+    "src/**/*.service.ts",
+    "src/**/*.module.ts",
+    "src/common/ticket-access.ts",
+    "src/common/validation.ts",
+    "src/common/guards/*.ts"
+  ],
+  "exclude": [
+    "**/*.spec.ts"
+  ],
+  "exclude-after-remap": true,
+  "check-coverage": true,
+  "lines": 80
+}

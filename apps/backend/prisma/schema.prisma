@@ -1,0 +1,508 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  EMPLOYEE
+  IT_SUPPORT
+  ADMIN
+}
+
+enum TicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+enum TicketPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum TaskStatus {
+  TODO
+  IN_PROGRESS
+  DONE
+}
+
+enum TaskPriority {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+model User {
+  id           String   @id @default(uuid())
+  name         String
+  email        String   @unique
+  passwordHash String?  @map("password_hash")
+  authVersion  Int      @default(0) @map("auth_version")
+  role         Role
+  isActive     Boolean  @default(true) @map("is_active")
+  deletedAt    DateTime? @map("deleted_at")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+  emailVerified Boolean @default(false) @map("email_verified")
+  image         String?
+
+  authSessions AuthSession[]
+  authAccounts AuthAccount[]
+  ticketsAsRequester Ticket[]         @relation("Requester")
+  ticketsAsAssignee  Ticket[]         @relation("Assignee")
+  comments           Comment[]
+  activities         TicketActivity[]
+  notifications      Notification[] @relation("NotificationRecipient")
+  notificationsSent  Notification[] @relation("NotificationActor")
+  groupMemberships   TeamGroupMember[]
+  ticketParticipations TicketParticipant[]
+  ticketReads TicketRead[]
+  reminders TicketReminder[]
+  ticketLinks TicketLink[]
+  savedTicketFilters SavedTicketFilter[]
+  tasks PersonalTask[]
+  chatMemberships ChatMember[]
+  chatMessages ChatMessage[]
+  ownedChatGroups ChatThread[]
+
+  @@map("users")
+}
+
+model ChatThread {
+  id           String   @id @default(uuid())
+  directKey    String?  @unique @map("direct_key")
+  title        String?
+  ownerId      String?  @map("owner_id")
+  announcement String   @default("")
+  pinnedMessageId String? @map("pinned_message_id")
+  deletedAt    DateTime? @map("deleted_at")
+  messageCount Int     @default(0) @map("message_count")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+  members      ChatMember[]
+  messages     ChatMessage[]
+  pinnedMessage ChatMessage? @relation("PinnedChatMessage", fields: [pinnedMessageId], references: [id], onDelete: SetNull)
+  events       ChatEvent[]
+  owner        User? @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+
+  @@map("chat_threads")
+}
+
+model ChatMember {
+  threadId         String @map("thread_id")
+  userId           String @map("user_id")
+  lastReadSequence Int    @default(0) @map("last_read_sequence")
+  joinedAfterSequence Int @default(0) @map("joined_after_sequence")
+  archivedAt       DateTime? @map("archived_at")
+  hiddenAt         DateTime? @map("hidden_at")
+  thread           ChatThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+  user             User       @relation(fields: [userId], references: [id], onDelete: Restrict)
+
+  @@id([threadId, userId])
+  @@index([userId])
+  @@map("chat_members")
+}
+
+model ChatMessage {
+  id        String   @id @default(uuid())
+  threadId  String   @map("thread_id")
+  authorId  String   @map("author_id")
+  clientId  String   @map("client_id")
+  sequence  Int
+  body      String
+  createdAt DateTime @default(now()) @map("created_at")
+  editedAt  DateTime? @map("edited_at")
+  deletedAt DateTime? @map("deleted_at")
+  thread    ChatThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+  author    User       @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  pinnedIn  ChatThread[] @relation("PinnedChatMessage")
+
+  @@unique([threadId, sequence])
+  @@unique([threadId, authorId, clientId])
+  @@map("chat_messages")
+}
+
+model ChatEvent {
+  id              String @id @default(uuid())
+  threadId        String @map("thread_id")
+  creatorId       String @map("creator_id")
+  title           String
+  description     String @default("")
+  startsAt        DateTime @map("starts_at")
+  endsAt          DateTime @map("ends_at")
+  reminderMinutes Int @map("reminder_minutes")
+  reminderAt      DateTime @map("reminder_at")
+  notifyAll       Boolean @map("notify_all")
+  recipientIds    String[] @map("recipient_ids")
+  thread          ChatThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+  notifications   Notification[]
+
+  @@index([threadId, startsAt])
+  @@index([reminderAt])
+  @@map("chat_events")
+}
+
+model AuthSession {
+  id          String   @id
+  token       String   @unique
+  userId      String   @map("user_id")
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  authVersion Int      @map("auth_version")
+  expiresAt   DateTime @map("expires_at")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  ipAddress   String?  @map("ip_address")
+  userAgent   String?  @map("user_agent")
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("auth_sessions")
+}
+
+model AuthAccount {
+  id                    String   @id
+  accountId             String   @map("account_id")
+  providerId            String   @map("provider_id")
+  userId                String   @map("user_id")
+  user                  User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?  @map("access_token")
+  refreshToken          String?  @map("refresh_token")
+  idToken               String?  @map("id_token")
+  accessTokenExpiresAt  DateTime? @map("access_token_expires_at")
+  refreshTokenExpiresAt DateTime? @map("refresh_token_expires_at")
+  scope                 String?
+  password              String?
+  createdAt             DateTime @default(now()) @map("created_at")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  @@unique([providerId, accountId])
+  @@index([userId])
+  @@map("auth_accounts")
+}
+
+model AuthVerification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @map("expires_at")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@index([identifier])
+  @@map("auth_verifications")
+}
+
+model Category {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  tickets Ticket[]
+
+  @@map("categories")
+}
+
+model Ticket {
+  id           String         @id @default(uuid())
+  ticketNumber String         @unique @map("ticket_number")
+  subject      String
+  description  String
+  status       TicketStatus   @default(OPEN)
+  priority     TicketPriority @default(MEDIUM)
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  resolvedAt   DateTime?      @map("resolved_at")
+  closedAt     DateTime?      @map("closed_at")
+  version      Int            @default(0)
+  clientRequestId String? @map("client_request_id")
+  requestFingerprint String? @map("request_fingerprint")
+
+  requesterId String   @map("requester_id")
+  requester   User     @relation("Requester", fields: [requesterId], references: [id])
+
+  assigneeId String? @map("assignee_id")
+  assignee   User?   @relation("Assignee", fields: [assigneeId], references: [id])
+
+  categoryId String   @map("category_id")
+  category   Category @relation(fields: [categoryId], references: [id])
+
+  comments   Comment[]
+  attachments TicketAttachment[]
+  firstResolution TicketResolution?
+  activities TicketActivity[]
+  participants TicketParticipant[]
+  notifications Notification[]
+  reads TicketRead[]
+  reminders TicketReminder[]
+  linksFrom TicketLink[] @relation("LinkSource")
+  linksTo TicketLink[] @relation("LinkTarget")
+
+  @@unique([requesterId, clientRequestId])
+  @@index([ticketNumber])
+  @@index([status])
+  @@index([requesterId])
+  @@index([assigneeId])
+  @@index([updatedAt])
+  @@index([createdAt])
+  @@index([resolvedAt])
+  @@map("tickets")
+}
+
+model TicketResolution {
+  ticketId   String   @id @map("ticket_id")
+  ticket     Ticket   @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  resolvedAt DateTime @map("resolved_at")
+  priority   TicketPriority
+
+  @@index([resolvedAt])
+  @@map("ticket_resolutions")
+}
+
+model SavedTicketFilter {
+  id     String @id @default(uuid())
+  userId String @map("user_id")
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  scope  String
+  name   String
+  params Json
+
+  @@unique([userId, scope, name])
+  @@map("saved_ticket_filters")
+}
+
+model TicketAttachment {
+  id           String @id @default(uuid())
+  ticketId     String @map("ticket_id")
+  ticket       Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  storageKey   String @unique @map("storage_key")
+  originalName String @map("original_name")
+  mimeType     String @map("mime_type")
+  size         Int
+  width        Int
+  height       Int
+  position     Int
+
+  @@index([ticketId, position])
+  @@map("ticket_attachments")
+}
+
+model Comment {
+  id        String   @id @default(uuid())
+  body      String
+  createdAt DateTime @default(now()) @map("created_at")
+
+  ticketId String @map("ticket_id")
+  ticket   Ticket @relation(fields: [ticketId], references: [id])
+
+  authorId String @map("author_id")
+  authorRoleAtCreation Role? @map("author_role_at_creation")
+  author   User   @relation(fields: [authorId], references: [id])
+
+  quotedCommentId String? @map("quoted_comment_id")
+  quotedComment Comment? @relation("CommentQuote", fields: [quotedCommentId], references: [id], onDelete: SetNull)
+  replies Comment[] @relation("CommentQuote")
+  hasQuote Boolean @default(false) @map("has_quote")
+  clientRequestId String? @map("client_request_id")
+  attachments CommentAttachment[]
+
+  @@unique([authorId, clientRequestId])
+  @@index([quotedCommentId])
+  @@index([ticketId, createdAt, id])
+  @@map("comments")
+}
+
+model CommentAttachment {
+  id String @id @default(uuid())
+  commentId String @map("comment_id")
+  comment Comment @relation(fields: [commentId], references: [id], onDelete: Cascade)
+  storageKey String @unique @map("storage_key")
+  originalName String @map("original_name")
+  mimeType String @map("mime_type")
+  size Int
+  width Int
+  height Int
+  position Int
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@index([commentId, position])
+  @@map("comment_attachments")
+}
+
+model TicketActivity {
+  id        String   @id @default(uuid())
+  action    String
+  fieldName String?  @map("field_name")
+  oldValue  String?  @map("old_value")
+  newValue  String?  @map("new_value")
+  createdAt DateTime @default(now()) @map("created_at")
+
+  ticketId String @map("ticket_id")
+  ticket   Ticket @relation(fields: [ticketId], references: [id])
+
+  actorId String? @map("actor_id")
+  actor   User?   @relation(fields: [actorId], references: [id])
+
+  @@map("ticket_activities")
+}
+
+model TeamGroup {
+  id        String   @id @default(uuid())
+  name      String   @unique
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  members TeamGroupMember[]
+
+  @@map("team_groups")
+}
+
+model TeamGroupMember {
+  groupId String    @map("group_id")
+  userId  String    @map("user_id")
+  group   TeamGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  user    User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([groupId, userId])
+  @@index([userId])
+  @@map("team_group_members")
+}
+
+model TicketParticipant {
+  ticketId String @map("ticket_id")
+  userId   String @map("user_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  ticket   Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  user     User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([ticketId, userId])
+  @@index([userId])
+  @@map("ticket_participants")
+}
+
+model Notification {
+  id          String   @id @default(uuid())
+  kind        String
+  title       String
+  message     String
+  createdAt   DateTime @default(now()) @map("created_at")
+  readAt      DateTime? @map("read_at")
+  recipientId String   @map("recipient_id")
+  actorId     String?  @map("actor_id")
+  ticketId    String?  @map("ticket_id")
+  chatEventId String?  @map("chat_event_id")
+  recipient   User     @relation("NotificationRecipient", fields: [recipientId], references: [id], onDelete: Cascade)
+  actor       User?    @relation("NotificationActor", fields: [actorId], references: [id], onDelete: SetNull)
+  ticket      Ticket?  @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  chatEvent   ChatEvent? @relation(fields: [chatEventId], references: [id], onDelete: Cascade)
+
+  @@unique([chatEventId, recipientId])
+  @@index([recipientId, readAt, createdAt])
+  @@map("notifications")
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  actorId   String   @map("actor_id")
+  action    String
+  entity    String
+  entityId  String   @map("entity_id")
+  details   Json
+  createdAt DateTime @default(now()) @map("created_at")
+  @@map("audit_logs")
+}
+
+model WorkspaceSetting {
+  id        String   @id @default("default")
+  slaEnabled Boolean @default(false) @map("sla_enabled")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("workspace_settings")
+}
+
+model SlaPolicy {
+  priority            TicketPriority @id
+  firstResponseHours  Int            @map("first_response_hours")
+  resolutionHours     Int            @map("resolution_hours")
+  updatedAt           DateTime       @updatedAt @map("updated_at")
+
+  @@map("sla_policies")
+}
+
+model TicketRead {
+  ticketId String @map("ticket_id")
+  userId String @map("user_id")
+  version Int
+  isUnread Boolean @default(false) @map("is_unread")
+  readAt DateTime @default(now()) @map("read_at")
+  ticket Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([ticketId, userId])
+  @@index([userId, isUnread])
+  @@map("ticket_reads")
+}
+
+model TicketReminder {
+  id String @id @default(uuid())
+  ticketId String @map("ticket_id")
+  userId String @map("user_id")
+  dueAt DateTime @map("due_at")
+  note String @default("")
+  completedAt DateTime? @map("completed_at")
+  createdAt DateTime @default(now()) @map("created_at")
+  ticket Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, completedAt, dueAt])
+  @@map("ticket_reminders")
+}
+
+model PersonalTask {
+  id                    String       @id @default(uuid())
+  userId                String       @map("user_id")
+  user                  User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title                 String
+  sourceUrl             String?      @map("source_url")
+  scheduledStart        DateTime?    @map("scheduled_start")
+  scheduledEnd          DateTime?    @map("scheduled_end")
+  reminderMinutes       Int?         @map("reminder_minutes")
+  reminderNotifiedAt    DateTime?    @map("reminder_notified_at")
+  status                TaskStatus   @default(TODO)
+  priority              TaskPriority @default(MEDIUM)
+  actualDurationSeconds Int          @default(0) @map("actual_duration_seconds")
+  timerStartedAt        DateTime?    @map("timer_started_at")
+  completedAt           DateTime?    @map("completed_at")
+  createdAt             DateTime     @default(now()) @map("created_at")
+  updatedAt             DateTime     @updatedAt @map("updated_at")
+
+  @@index([userId, scheduledStart])
+  @@index([userId, status])
+  @@map("personal_tasks")
+}
+
+model TicketLink {
+  id String @id @default(uuid())
+  sourceId String @map("source_id")
+  targetId String @map("target_id")
+  createdById String @map("created_by_id")
+  relation String @default("RELATED")
+  createdAt DateTime @default(now()) @map("created_at")
+  source Ticket @relation("LinkSource", fields: [sourceId], references: [id], onDelete: Cascade)
+  target Ticket @relation("LinkTarget", fields: [targetId], references: [id], onDelete: Cascade)
+  createdBy User @relation(fields: [createdById], references: [id])
+
+  @@unique([sourceId, targetId])
+  @@index([targetId])
+  @@map("ticket_links")
+}
